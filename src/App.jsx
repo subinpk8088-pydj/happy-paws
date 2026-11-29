@@ -6,7 +6,7 @@ import Footer from "./components/Footer";
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-lilac">
+    <div className="min-h-screen bg-lilac text-plum overflow-x-clip">
       <Navbar />
       <Hero />
       <Services />
