@@ -1,21 +1,51 @@
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+/* Global reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Full-width page setup */
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
 
 body {
-  margin: 0;
+  min-width: 320px;
   background-color: #F3EEFF;
   color: #2D1B4E;
   font-family: 'Nunito', sans-serif;
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
 
-::selection { background: #FF8A65; color: #fff; }
-:focus-visible { outline: 3px solid #FF8A65; outline-offset: 3px; }
+/* Selection */
+::selection {
+  background: #FF8A65;
+  color: #fff;
+}
 
+/* Keyboard accessibility */
+:focus-visible {
+  outline: 3px solid #FF8A65;
+  outline-offset: 3px;
+}
+
+/* Reduced motion accessibility */
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
+  html {
+    scroll-behavior: auto;
+  }
 }
